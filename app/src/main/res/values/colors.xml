@@ -2,4 +2,21 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    
+    <!-- Light Theme -->
+    <color name="primary_light">#6750A4</color>
+    <color name="onPrimary_light">#FFFFFF</color>
+    <color name="surface_light">#FEF7FF</color>
+    <color name="holiday_bg_light">#E0F2F1</color>
+    
+    <!-- Dark Theme (Black-Purple) -->
+    <color name="primary_dark">#D0BCFF</color>
+    <color name="onPrimary_dark">#381E72</color>
+    <color name="surface_dark">#1C1B1F</color>
+    <color name="bg_dark_purple">#120D1D</color>
+    <color name="holiday_bg_dark">#1A237E</color>
+
+    <!-- Default Holiday Background -->
+    <color name="holiday_bg">@color/holiday_bg_light</color>
+    <color name="title_bg_white">#CCFFFFFF</color>
 </resources>
